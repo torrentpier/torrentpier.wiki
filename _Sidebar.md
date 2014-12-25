@@ -1,3 +1,2 @@
-[Центр загрузки](http://get.torrentpier.me/)
-
-[Демо-версия](http://demo.torrentpier.me/)
+[Центр загрузки](https://get.torrentpier.me/)
+[Демо-версия](https://demo.torrentpier.me/)
