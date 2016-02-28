@@ -75,6 +75,18 @@ $result = $db->select(BB_USERS, function(\Zend\Db\Sql\Select $select) {
     $select->join(['t' => BB_TOPICS], 't.topic_poster = u.user_id', ['title' => 'topic_title']);
 });
 
-$result->one(); // array('field' => 'value', ...)
-$result->all(); // array(array('field' => 'value', ...))
+/** @var \ArrayObject $oneResult **/
+$oneResult = $result->one();
+/** @var \Zend\Db\ResultSet\ResultSet $moreResult **/
+$moreResult = $result->all();
+```
+
+## Increment
+```php
+$countRows = $db->increment($table, $field, $where = null, $num = 1)
+```
+
+## Decrement
+```php
+$countRows = $db->decrement($table, $field, $where = null, $num = 1)
 ```
