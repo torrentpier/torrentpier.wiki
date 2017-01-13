@@ -1,10 +1,10 @@
 $container property name MUST be equals to to the first word of class name in lower case: ExampleServiceProvider -> example.
 
-`namespace TorrentPier\ServiceProviders;
+    namespace TorrentPier\ServiceProviders;
 
-use Pimple\Container;
-use Pimple\ServiceProviderInterface;
-use ExampleNamespace\Example;
+    use Pimple\Container;
+    use Pimple\ServiceProviderInterface;
+    use ExampleNamespace\Example;
 
 /**
  * Class ExampleServiceProvider
