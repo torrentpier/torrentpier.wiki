@@ -6,20 +6,20 @@ $container property name MUST be equals to to the first word of class name in lo
     use Pimple\ServiceProviderInterface;
     use ExampleNamespace\Example;
 
-/**
- * Class ExampleServiceProvider
- * @package TorrentPier\ServiceProviders
- */
-class ExampleServiceProvider implements ServiceProviderInterface
-{
     /**
-     * {@inheritdoc}
-     */
-    public function register(Container $container)
+     * Class ExampleServiceProvider
+     * @package TorrentPier\ServiceProviders
+    */
+    class ExampleServiceProvider implements ServiceProviderInterface
     {
-        $container['example'] = function (Container $container) {
-            return new Example();
-        };
+        /**
+         * {@inheritdoc}
+         */
+        public function register(Container $container)
+        {
+            $container['example'] = function (Container $container) {
+                return new Example();
+            };
+        }
     }
-}
-`
+
