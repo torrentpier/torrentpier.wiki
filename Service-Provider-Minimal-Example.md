@@ -13,7 +13,7 @@ $container property name MUST be equals to the first word of class name in lower
     class ExampleServiceProvider implements ServiceProviderInterface
     {
         /**
-         * {@inheritdoc}
+         * @inheritdoc
          */
         public function register(Container $container)
         {
