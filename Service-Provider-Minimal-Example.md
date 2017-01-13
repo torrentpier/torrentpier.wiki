@@ -1,4 +1,4 @@
-$container property name MUST be equels to to the first word of class name in lower case: ExampleServiceProvider -> example.
+$container property name MUST be equals to to the first word of class name in lower case: ExampleServiceProvider -> example.
 
 `namespace TorrentPier\ServiceProviders;
 
